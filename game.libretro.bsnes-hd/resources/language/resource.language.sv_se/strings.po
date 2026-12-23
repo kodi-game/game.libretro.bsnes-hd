@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.bsnes-hd\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2023-03-27 23:42i\n"
-"PO-Revision-Date: 2026-12-23 06:29+0000\n"
+"PO-Revision-Date: 2026-12-23 06:32+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-bsnes-hd/sv_se/>\n"
 "Language: sv_se\n"
@@ -87,7 +87,7 @@ msgstr "PPU (video) – avflätning"
 
 msgctxt "#30015"
 msgid "PPU (Video) - No Sprite Limit"
-msgstr "PPU (video) – ingen gräns för spritar"
+msgstr "PPU (video) – obegränsat antal grafikobjekt"
 
 msgctxt "#30016"
 msgid "PPU (Video) - No VRAM Blocking"
@@ -175,7 +175,7 @@ msgstr "Bredbild – bakgrundslager 4"
 
 msgctxt "#30037"
 msgid "Widescreen - Sprites"
-msgstr "Bredbild – spritar"
+msgstr "Bredbild – grafikobjekt"
 
 msgctxt "#30038"
 msgid "Widescreen - Area Background Color"
@@ -595,7 +595,7 @@ msgstr "Avflätar alla spel genom att rendera internt i 480p. Prestandaförluste
 
 msgctxt "#30142"
 msgid "Removes any limit to the number of sprites that can be drawn simultaneously on screen. May cause issues with certain games."
-msgstr "Tar bort gränsen för hur många spritar som kan visas samtidigt på skärmen. Kan orsaka problem i vissa spel."
+msgstr "Tar bort gränsen för hur många grafikobjekt som kan visas samtidigt på skärmen. Kan orsaka problem i vissa spel."
 
 msgctxt "#30143"
 msgid "Emulates a bug in older releases of ZSNES and Snes9x, where VRAM blocking was not emulated. A few older ROM hacks relied on this behavior and will render graphics incorrectly if not enabled. This option is extremely inaccurate and hurts PPU speed, so it is recommended to leave it disabled unless you need to play a game that is otherwise incompatible with this core."
@@ -655,7 +655,7 @@ msgstr "4 bildrutor"
 
 msgctxt "#30157"
 msgid "Defines whether the core should always expect headered ROMs when using IPS patches."
-msgstr "Anger om kärnan alltid ska förvänta sig ROM-filer med header när IPS-korrigeringar används."
+msgstr "Anger om kärnan alltid ska förvänta sig ROM-filer med huvud när IPS-korrigeringar används."
 
 msgctxt "#30158"
 msgid "Allows to increase the horizontal and vertical resolution of the Mode 7 graphics used in certain games. If disabled, the original unaltered Mode 7 graphics will be used."
@@ -855,7 +855,7 @@ msgstr "Anger hur bredbildsläget ska användas för bakgrundslager 4."
 
 msgctxt "#30207"
 msgid "Adjusts how sprites and objects should be rendered when using Widescreen Mode."
-msgstr "Anger hur spritar och objekt ska renderas i bredbildsläge."
+msgstr "Anger hur grafikobjekt och andra objekt ska renderas i bredbildsläge."
 
 msgctxt "#30208"
 msgid "Render when in safe area"
@@ -871,7 +871,7 @@ msgstr "Klipp vid bredbildens kanter"
 
 msgctxt "#30211"
 msgid "Hide sprites entirely"
-msgstr "Dölj alla spritar"
+msgstr "Dölj alla grafikobjekt"
 
 msgctxt "#30212"
 msgid "Specifies when to fill the backgrounds of the widescreen areas with the scanline background colors."
